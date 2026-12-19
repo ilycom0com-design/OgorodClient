@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+[[mods]]
+modId="ogorodclient"
+version="1.0.0"
+displayName="Ogorod Client"
+description='''Client-side visual utility mod for Minecraft 1.16.5.'''
